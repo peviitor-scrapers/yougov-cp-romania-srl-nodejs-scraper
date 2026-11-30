@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (42)
+## Current Job Listings (41)
 
-_Generated: 2026-11-28T15:07:13.527Z_
+_Generated: 2026-11-30T18:29:00.008Z_
+
+### Head of YouGov Sport UK
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Head-of-YouGov-Sports-UK_JR1055-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Head-of-YouGov-Sports-UK_JR1055-1)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1055
+- **Status:** scraped
 
 ### Research Executive - Public Sector & Charities
 
@@ -38,14 +46,6 @@ _Generated: 2026-11-28T15:07:13.527Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1078
-- **Status:** scraped
-
-### People Partner- APAC
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/People-Partner_JR1044-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/People-Partner_JR1044-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1044
 - **Status:** scraped
 
 ### Werkstudent/in (m/w/d) im Marktforschung, Globales Team
@@ -222,14 +222,6 @@ _Generated: 2026-11-28T15:07:13.527Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1119
-- **Status:** scraped
-
-### Junior Consultant – Retail
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Warsaw-Poland/Junior-Consultant---Retail_JR1090](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Warsaw-Poland/Junior-Consultant---Retail_JR1090)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1090
 - **Status:** scraped
 
 ### Senior Software Engineer, Python (Remote)
