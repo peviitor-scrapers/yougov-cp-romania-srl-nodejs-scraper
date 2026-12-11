@@ -10,11 +10,171 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (41)
+## Current Job Listings (49)
 
-_Generated: 2026-11-30T18:29:00.008Z_
+_Generated: 2026-12-11T22:55:46.164Z_
+
+### Data Enablement Product Manager
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Portland-United-States-of-America/Data-Enablement-Product-Manager_JR1100](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Portland-United-States-of-America/Data-Enablement-Product-Manager_JR1100)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1100
+- **Status:** scraped
+
+### Account Manager
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Paris-France/Account-Manager_JR1193](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Paris-France/Account-Manager_JR1193)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1193
+- **Status:** scraped
+
+### Senior Research Manager
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Dubai-United-Arab-Emirates/Senior-Research-Manager_JR1192](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Dubai-United-Arab-Emirates/Senior-Research-Manager_JR1192)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1192
+- **Status:** scraped
+
+### Senior Software Engineer, Python (Remote)
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest/Senior-Software-Engineer--Remote-_JR0657-2](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest/Senior-Software-Engineer--Remote-_JR0657-2)
+- **Work Mode:** hybrid
+- **Location:** Bucharest
+- **Tags:** JR0657
+- **Status:** scraped
+
+### Associate Manager, Research
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Hong-Kong-Hong-Kong/Associate-Manager--Research_JR1130](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Hong-Kong-Hong-Kong/Associate-Manager--Research_JR1130)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1130
+- **Status:** scraped
+
+### Sales Executive
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Sales-Executive_JR1187](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Sales-Executive_JR1187)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1187
+- **Status:** scraped
+
+### Junior Consultant (m/w/d) Süßware National
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Junior-Consultant--m-w-d--Sware-National_JR1191](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Junior-Consultant--m-w-d--Sware-National_JR1191)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1191
+- **Status:** scraped
+
+### Junior Research Executive in der Meinungsforschung im Team „Political Research“
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Junior-Research-Executive-in-der-Meinungsforschung-im-Team--Political-Research-_JR1190-2](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Junior-Research-Executive-in-der-Meinungsforschung-im-Team--Political-Research-_JR1190-2)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1190
+- **Status:** scraped
+
+### Regional Panel Manager
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest-Romania/Regional-Panel-Manager_JR1189](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest-Romania/Regional-Panel-Manager_JR1189)
+- **Work Mode:** hybrid
+- **Location:** Bucharest, România
+- **Tags:** JR1189
+- **Status:** scraped
+
+### Praktikum Quantitative Marktforschung (m/w/d)
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Praktikum-Quantitative-Marktforschung--m-w-d-_JR1182-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Praktikum-Quantitative-Marktforschung--m-w-d-_JR1182-1)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1182
+- **Status:** scraped
+
+### Consultant Media & Entertainment (m/w/d)
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Consultant-Media---Entertainment--m-w-d-_JR1167](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Consultant-Media---Entertainment--m-w-d-_JR1167)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1167
+- **Status:** scraped
+
+### Head of New Business, MENA
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Dubai-United-Arab-Emirates/Head-of-New-Business--MENA_JR1185](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Dubai-United-Arab-Emirates/Head-of-New-Business--MENA_JR1185)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1185
+- **Status:** scraped
+
+### Business Development Director
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Boulder-United-States-of-America/Business-Development-Director_JR1175](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Boulder-United-States-of-America/Business-Development-Director_JR1175)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1175
+- **Status:** scraped
+
+### Senior Director (m/w/d) YouGov Shopper Deutschland - CMT Multinational Clients
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Senior-Director--m-w-d--YouGov-Shopper-Deutschland---CMT-Multinational-Clients_JR1184-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Senior-Director--m-w-d--YouGov-Shopper-Deutschland---CMT-Multinational-Clients_JR1184-1)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1184
+- **Status:** scraped
+
+### Junior Sales Executive
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Madrid-Spain/Junior-Sales-Executive_JR1181-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Madrid-Spain/Junior-Sales-Executive_JR1181-1)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1181
+- **Status:** scraped
+
+### Senior Research Manager, Fixed-Term Contract
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Sydney-Australia/Senior-Research-Manager--Fixed-Term-Contract_JR1180](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Sydney-Australia/Senior-Research-Manager--Fixed-Term-Contract_JR1180)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1180
+- **Status:** scraped
+
+### Senior Research Manager
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Sydney-Australia/Senior-Research-Manager_JR1179](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Sydney-Australia/Senior-Research-Manager_JR1179)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1179
+- **Status:** scraped
+
+### Research Manager
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Sydney-Australia/Research-Manager_JR1177](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Sydney-Australia/Research-Manager_JR1177)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1177
+- **Status:** scraped
+
+### Sales Manager
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Sales-Manager_JR1141](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Sales-Manager_JR1141)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1141
+- **Status:** scraped
+
+### Head of New Business, UK
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Head-of-New-Business--UK_JR1172-2](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Head-of-New-Business--UK_JR1172-2)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1172
+- **Status:** scraped
 
 ### Head of YouGov Sport UK
 
@@ -22,14 +182,6 @@ _Generated: 2026-11-30T18:29:00.008Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1055
-- **Status:** scraped
-
-### Research Executive - Public Sector & Charities
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Research-Executive---Public-Sector---Charities_JR1171](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Research-Executive---Public-Sector---Charities_JR1171)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1171
 - **Status:** scraped
 
 ### Pflicht-Praktikum im Bereich Consumer Panels Central Specialist Team (m/w/d)
@@ -40,14 +192,6 @@ _Generated: 2026-11-30T18:29:00.008Z_
 - **Tags:** JR1166
 - **Status:** scraped
 
-### Account Director
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Chicago-United-States-of-America/Account-Director_JR1078](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Chicago-United-States-of-America/Account-Director_JR1078)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1078
-- **Status:** scraped
-
 ### Werkstudent/in (m/w/d) im Marktforschung, Globales Team
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Werkstudent-in--m-w-d--im-Marktforschung--Globales-Team_JR1159](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Werkstudent-in--m-w-d--im-Marktforschung--Globales-Team_JR1159)
@@ -56,44 +200,12 @@ _Generated: 2026-11-30T18:29:00.008Z_
 - **Tags:** JR1159
 - **Status:** scraped
 
-### Research Executive, Client Service
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bangalore/Research-Executive--Client-Service_JR1037](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bangalore/Research-Executive--Client-Service_JR1037)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1037
-- **Status:** scraped
-
-### Senior Product Manager – Data Products
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Senior-Product-Manager---Data-Products_JR1161](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Senior-Product-Manager---Data-Products_JR1161)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1161
-- **Status:** scraped
-
-### Senior Data Analyst
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Senior-Data-Analyst_JR1093](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Senior-Data-Analyst_JR1093)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1093
-- **Status:** scraped
-
 ### Senior Data Methodology Analyst
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Senior-Data-Methodology-Analyst_JR1051](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Senior-Data-Methodology-Analyst_JR1051)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1051
-- **Status:** scraped
-
-### Praktikant\*in (m/w/d) - Client Commercial Team
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Werkstudent--m-w-d----Client-Commercial-Team_JR1059](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Werkstudent--m-w-d----Client-Commercial-Team_JR1059)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1059
 - **Status:** scraped
 
 ### Talent Acquisition Partner
@@ -160,36 +272,12 @@ _Generated: 2026-11-30T18:29:00.008Z_
 - **Tags:** JR1126
 - **Status:** scraped
 
-### Associate Manager, Research
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Hong-Kong-Hong-Kong/Associate-Manager--Research_JR1130](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Hong-Kong-Hong-Kong/Associate-Manager--Research_JR1130)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1130
-- **Status:** scraped
-
-### Head of B2B Editorial Content
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Head-of-B2B-Editorial-Content_JR1146](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Head-of-B2B-Editorial-Content_JR1146)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1146
-- **Status:** scraped
-
 ### Business Development Manager, Sport
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Business-Development-Manager--Sport_JR1140](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Business-Development-Manager--Sport_JR1140)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1140
-- **Status:** scraped
-
-### Research Manager
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bangkok-Thailand/Research-Manager_JR1137](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bangkok-Thailand/Research-Manager_JR1137)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1137
 - **Status:** scraped
 
 ### Data Scientist
@@ -206,30 +294,6 @@ _Generated: 2026-11-30T18:29:00.008Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1129
-- **Status:** scraped
-
-### Business Development Manager
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bangkok-Thailand/Business-Development-Manager_JR0897](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bangkok-Thailand/Business-Development-Manager_JR0897)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR0897
-- **Status:** scraped
-
-### Sales Representative (m/w/d)
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Sales-Representative--m-w-d-_JR1119](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Sales-Representative--m-w-d-_JR1119)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1119
-- **Status:** scraped
-
-### Senior Software Engineer, Python (Remote)
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Warsaw/Senior-Software-Engineer--Remote-_JR0657-2](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Warsaw/Senior-Software-Engineer--Remote-_JR0657-2)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR0657
 - **Status:** scraped
 
 ### Sales Development Representative
