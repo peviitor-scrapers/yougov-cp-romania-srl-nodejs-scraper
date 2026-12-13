@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-12 |
+| Last Scraped | 2026-12-13 |
 
-## Current Job Listings (49)
+## Current Job Listings (50)
 
-_Generated: 2026-12-12T21:38:38.355Z_
+_Generated: 2026-12-13T20:58:01.245Z_
+
+### Research Executive, Client Service
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/Research-Executive--Client-Service_JR1037](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/Research-Executive--Client-Service_JR1037)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1037
+- **Status:** scraped
 
 ### Data Enablement Product Manager
 
