@@ -10,18 +10,26 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-15 |
 
 ## Current Job Listings (50)
 
-_Generated: 2026-12-13T20:58:01.245Z_
+_Generated: 2026-12-15T00:40:50.592Z_
 
-### Research Executive, Client Service
+### Research Executive
 
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/Research-Executive--Client-Service_JR1037](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/Research-Executive--Client-Service_JR1037)
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mexico-City-Mexico/Research-Executive_JR1194](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mexico-City-Mexico/Research-Executive_JR1194)
 - **Work Mode:** hybrid
 - **Location:** România
-- **Tags:** JR1037
+- **Tags:** JR1194
+- **Status:** scraped
+
+### Sales Development Representative (SDR)
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Chicago-United-States-of-America/Sales-Development-Representative--SDR-_JR1196](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Chicago-United-States-of-America/Sales-Development-Representative--SDR-_JR1196)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1196
 - **Status:** scraped
 
 ### Data Enablement Product Manager
@@ -398,14 +406,6 @@ _Generated: 2026-12-13T20:58:01.245Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR0887
-- **Status:** scraped
-
-### Trainee in der Sozialforschung (befristet auf 1 Jahr)
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Zurich-Switzerland/Trainee-in-der-Sozialforschung--befristet-auf-1-Jahr-_JR0880](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Zurich-Switzerland/Trainee-in-der-Sozialforschung--befristet-auf-1-Jahr-_JR0880)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR0880
 - **Status:** scraped
 
 ### Stage de fin d'études – Chargé(e) d’études marketing
