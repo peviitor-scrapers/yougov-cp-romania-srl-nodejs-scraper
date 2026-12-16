@@ -12,9 +12,17 @@
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (50)
+## Current Job Listings (51)
 
-_Generated: 2026-12-16T01:57:05.240Z_
+_Generated: 2026-12-16T16:44:45.881Z_
+
+### Junior Research Executive, 1 year Fixed Term Contract
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Junior-Research-Executive--1-year-Fixed-Term-Contract_JR1202](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Junior-Research-Executive--1-year-Fixed-Term-Contract_JR1202)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1202
+- **Status:** scraped
 
 ### Senior EU Accountant
 
