@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (50)
 
-_Generated: 2026-12-15T00:40:50.592Z_
+_Generated: 2026-12-16T01:57:05.240Z_
+
+### Senior EU Accountant
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Senior-EU-Accountant_JR1005](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Senior-EU-Accountant_JR1005)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1005
+- **Status:** scraped
 
 ### Research Executive
 
@@ -334,14 +342,6 @@ _Generated: 2026-12-15T00:40:50.592Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1103
-- **Status:** scraped
-
-### Senior EU Accountant
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Senior-EU-Accountant_JR1005](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Senior-EU-Accountant_JR1005)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1005
 - **Status:** scraped
 
 ### Senior Research Director
