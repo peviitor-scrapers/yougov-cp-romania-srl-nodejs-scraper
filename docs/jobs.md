@@ -10,11 +10,51 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (51)
+## Current Job Listings (53)
 
-_Generated: 2026-12-16T16:44:45.881Z_
+_Generated: 2026-12-17T12:27:47.492Z_
+
+### Pflicht-Praktikum im Bereich Consumer Panels Central Specialist Team (m/w/d)
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Pflicht-Praktikum-im-Bereich-Consumer-Panels-Central-Specialist-Team--m-w-d-_JR1166](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Pflicht-Praktikum-im-Bereich-Consumer-Panels-Central-Specialist-Team--m-w-d-_JR1166)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1166
+- **Status:** scraped
+
+### Praktikum Quantitative Marktforschung (m/w/d)
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Praktikum-Quantitative-Marktforschung--m-w-d-_JR1182-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Praktikum-Quantitative-Marktforschung--m-w-d-_JR1182-1)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1182
+- **Status:** scraped
+
+### Junior Research Executive in der Meinungsforschung im Team „Political Research“
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Junior-Research-Executive-in-der-Meinungsforschung-im-Team--Political-Research-_JR1190-2](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Junior-Research-Executive-in-der-Meinungsforschung-im-Team--Political-Research-_JR1190-2)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1190
+- **Status:** scraped
+
+### Research Executive, Client Service
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/Research-Executive--Client-Service_JR1037](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/Research-Executive--Client-Service_JR1037)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1037
+- **Status:** scraped
+
+### Survey Analytics Analyst II
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mexico-City-Mexico/Survey-Analytics-Analyst-II_JR1199](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mexico-City-Mexico/Survey-Analytics-Analyst-II_JR1199)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1199
+- **Status:** scraped
 
 ### Junior Research Executive, 1 year Fixed Term Contract
 
@@ -104,28 +144,12 @@ _Generated: 2026-12-16T16:44:45.881Z_
 - **Tags:** JR1191
 - **Status:** scraped
 
-### Junior Research Executive in der Meinungsforschung im Team „Political Research“
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Junior-Research-Executive-in-der-Meinungsforschung-im-Team--Political-Research-_JR1190-2](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Junior-Research-Executive-in-der-Meinungsforschung-im-Team--Political-Research-_JR1190-2)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1190
-- **Status:** scraped
-
 ### Regional Panel Manager
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest-Romania/Regional-Panel-Manager_JR1189](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest-Romania/Regional-Panel-Manager_JR1189)
 - **Work Mode:** hybrid
 - **Location:** Bucharest, România
 - **Tags:** JR1189
-- **Status:** scraped
-
-### Praktikum Quantitative Marktforschung (m/w/d)
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Praktikum-Quantitative-Marktforschung--m-w-d-_JR1182-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Praktikum-Quantitative-Marktforschung--m-w-d-_JR1182-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1182
 - **Status:** scraped
 
 ### Consultant Media & Entertainment (m/w/d)
@@ -214,14 +238,6 @@ _Generated: 2026-12-16T16:44:45.881Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1055
-- **Status:** scraped
-
-### Pflicht-Praktikum im Bereich Consumer Panels Central Specialist Team (m/w/d)
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Pflicht-Praktikum-im-Bereich-Consumer-Panels-Central-Specialist-Team--m-w-d-_JR1166](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Pflicht-Praktikum-im-Bereich-Consumer-Panels-Central-Specialist-Team--m-w-d-_JR1166)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1166
 - **Status:** scraped
 
 ### Werkstudent/in (m/w/d) im Marktforschung, Globales Team
