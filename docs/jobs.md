@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (53)
+## Current Job Listings (51)
 
-_Generated: 2026-12-17T12:27:47.492Z_
+_Generated: 2026-12-18T12:01:56.544Z_
 
 ### Pflicht-Praktikum im Bereich Consumer Panels Central Specialist Team (m/w/d)
 
@@ -288,14 +288,6 @@ _Generated: 2026-12-17T12:27:47.492Z_
 - **Tags:** JR1134
 - **Status:** scraped
 
-### DESKTOP SUPPORT TECHNICIAN
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Navi-Mumbai-India/DESKTOP-SUPPORT-TECHNICIAN_JR1151-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Navi-Mumbai-India/DESKTOP-SUPPORT-TECHNICIAN_JR1151-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1151
-- **Status:** scraped
-
 ### Panel Member Support Executive
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Panel-Member-Support-Executive_JR1150](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Panel-Member-Support-Executive_JR1150)
@@ -310,14 +302,6 @@ _Generated: 2026-12-17T12:27:47.492Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1149
-- **Status:** scraped
-
-### Advance Solution Team Intern
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Milano-Italy/Advanced-Solution-team---Intern_JR1126](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Milano-Italy/Advanced-Solution-team---Intern_JR1126)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1126
 - **Status:** scraped
 
 ### Business Development Manager, Sport
