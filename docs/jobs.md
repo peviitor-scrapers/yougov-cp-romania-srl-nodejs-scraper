@@ -10,11 +10,27 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (51)
+## Current Job Listings (52)
 
-_Generated: 2026-12-18T12:01:56.544Z_
+_Generated: 2026-12-19T11:32:50.787Z_
+
+### Research Executive - Public Sector & Charities
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Research-Executive---Public-Sector---Charities_JR1171](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Research-Executive---Public-Sector---Charities_JR1171)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1171
+- **Status:** scraped
+
+### Legal Counsel, Commercial
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Legal-Counsel--Commercial_JR1204](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Legal-Counsel--Commercial_JR1204)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1204
+- **Status:** scraped
 
 ### Pflicht-Praktikum im Bereich Consumer Panels Central Specialist Team (m/w/d)
 
@@ -230,14 +246,6 @@ _Generated: 2026-12-18T12:01:56.544Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1172
-- **Status:** scraped
-
-### Head of YouGov Sport UK
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Head-of-YouGov-Sports-UK_JR1055-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Head-of-YouGov-Sports-UK_JR1055-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1055
 - **Status:** scraped
 
 ### Werkstudent/in (m/w/d) im Marktforschung, Globales Team
