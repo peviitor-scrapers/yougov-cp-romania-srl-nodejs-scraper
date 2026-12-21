@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
-## Current Job Listings (52)
+## Current Job Listings (51)
 
-_Generated: 2026-12-20T11:41:38.749Z_
+_Generated: 2026-12-21T14:22:11.827Z_
+
+### Data Scientist
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest-Romania/Senior-Data-Scientist_JR1128-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest-Romania/Senior-Data-Scientist_JR1128-1)
+- **Work Mode:** hybrid
+- **Location:** Bucharest, România
+- **Tags:** JR1128
+- **Status:** scraped
 
 ### Research Executive - Public Sector & Charities
 
@@ -304,28 +312,12 @@ _Generated: 2026-12-20T11:41:38.749Z_
 - **Tags:** JR1150
 - **Status:** scraped
 
-### Data Management Working Student (Finnish Speaker)
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Copenhagen-Denmark/Data-Management-Working-Student--Finnish-Speaker-_JR1149](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Copenhagen-Denmark/Data-Management-Working-Student--Finnish-Speaker-_JR1149)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1149
-- **Status:** scraped
-
 ### Business Development Manager, Sport
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Business-Development-Manager--Sport_JR1140](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Business-Development-Manager--Sport_JR1140)
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1140
-- **Status:** scraped
-
-### Data Scientist
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest-Romania/Senior-Data-Scientist_JR1128-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bucharest-Romania/Senior-Data-Scientist_JR1128-1)
-- **Work Mode:** hybrid
-- **Location:** Bucharest, România
-- **Tags:** JR1128
 - **Status:** scraped
 
 ### Article Master - Intern
