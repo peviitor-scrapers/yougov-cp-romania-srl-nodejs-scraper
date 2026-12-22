@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
-## Current Job Listings (51)
+## Current Job Listings (46)
 
-_Generated: 2026-12-21T14:22:11.827Z_
+_Generated: 2026-12-22T13:33:09.520Z_
 
 ### Data Scientist
 
@@ -62,14 +62,6 @@ _Generated: 2026-12-21T14:22:11.827Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1190
-- **Status:** scraped
-
-### Research Executive, Client Service
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/Research-Executive--Client-Service_JR1037](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai/Research-Executive--Client-Service_JR1037)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1037
 - **Status:** scraped
 
 ### Survey Analytics Analyst II
@@ -142,14 +134,6 @@ _Generated: 2026-12-21T14:22:11.827Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** JR0657
-- **Status:** scraped
-
-### Associate Manager, Research
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Hong-Kong-Hong-Kong/Associate-Manager--Research_JR1130](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Hong-Kong-Hong-Kong/Associate-Manager--Research_JR1130)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1130
 - **Status:** scraped
 
 ### Sales Executive
@@ -256,14 +240,6 @@ _Generated: 2026-12-21T14:22:11.827Z_
 - **Tags:** JR1172
 - **Status:** scraped
 
-### Werkstudent/in (m/w/d) im Marktforschung, Globales Team
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Werkstudent-in--m-w-d--im-Marktforschung--Globales-Team_JR1159](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Werkstudent-in--m-w-d--im-Marktforschung--Globales-Team_JR1159)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1159
-- **Status:** scraped
-
 ### Senior Data Methodology Analyst
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Senior-Data-Methodology-Analyst_JR1051](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Senior-Data-Methodology-Analyst_JR1051)
@@ -278,22 +254,6 @@ _Generated: 2026-12-21T14:22:11.827Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1138
-- **Status:** scraped
-
-### Pflichtpraktikant\*in (m/w/d) Marktforschung - Retail
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Pflichtpraktikant-in--m-w-d--Marktforschung---Retail_JR1148](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Pflichtpraktikant-in--m-w-d--Marktforschung---Retail_JR1148)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1148
-- **Status:** scraped
-
-### Praktikum (m/w/d) Marktforschung - Retail
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Praktikum--m-w-d--Marktforschung---Retail_JR1147-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Nuremberg-Germany/Praktikum--m-w-d--Marktforschung---Retail_JR1147-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1147
 - **Status:** scraped
 
 ### GEO and SEO content manager
