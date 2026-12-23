@@ -10,11 +10,35 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (46)
 
-_Generated: 2026-12-22T13:33:09.520Z_
+_Generated: 2026-12-23T13:10:38.378Z_
+
+### Junior Survey Manager
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Junior-Survey-Manager_JR1207](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Junior-Survey-Manager_JR1207)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1207
+- **Status:** scraped
+
+### Payroll Analyst
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Payroll-Analyst_JR1209](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Payroll-Analyst_JR1209)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1209
+- **Status:** scraped
+
+### Facilities Assistant
+
+- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Facilities-Assistant_JR1203](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Facilities-Assistant_JR1203)
+- **Work Mode:** hybrid
+- **Location:** România
+- **Tags:** JR1203
+- **Status:** scraped
 
 ### Data Scientist
 
@@ -46,14 +70,6 @@ _Generated: 2026-12-22T13:33:09.520Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1166
-- **Status:** scraped
-
-### Praktikum Quantitative Marktforschung (m/w/d)
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Praktikum-Quantitative-Marktforschung--m-w-d-_JR1182-1](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Praktikum-Quantitative-Marktforschung--m-w-d-_JR1182-1)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1182
 - **Status:** scraped
 
 ### Junior Research Executive in der Meinungsforschung im Team „Political Research“
@@ -216,14 +232,6 @@ _Generated: 2026-12-22T13:33:09.520Z_
 - **Tags:** JR1179
 - **Status:** scraped
 
-### Research Manager
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Sydney-Australia/Research-Manager_JR1177](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Sydney-Australia/Research-Manager_JR1177)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1177
-- **Status:** scraped
-
 ### Sales Manager
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Sales-Manager_JR1141](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/New-York-United-States-of-America/Sales-Manager_JR1141)
@@ -310,14 +318,6 @@ _Generated: 2026-12-22T13:33:09.520Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1103
-- **Status:** scraped
-
-### Senior Research Director
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Portland-United-States-of-America/Senior-Research-Director_JR1089](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Portland-United-States-of-America/Senior-Research-Director_JR1089)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1089
 - **Status:** scraped
 
 ### Sales Development Representative (SDR)
