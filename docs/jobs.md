@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
-## Current Job Listings (46)
+## Current Job Listings (43)
 
-_Generated: 2026-12-23T13:10:38.378Z_
+_Generated: 2026-12-24T13:18:35.196Z_
 
 ### Junior Survey Manager
 
@@ -22,14 +22,6 @@ _Generated: 2026-12-23T13:10:38.378Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1207
-- **Status:** scraped
-
-### Payroll Analyst
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Payroll-Analyst_JR1209](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Payroll-Analyst_JR1209)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1209
 - **Status:** scraped
 
 ### Facilities Assistant
@@ -72,14 +64,6 @@ _Generated: 2026-12-23T13:10:38.378Z_
 - **Tags:** JR1166
 - **Status:** scraped
 
-### Junior Research Executive in der Meinungsforschung im Team „Political Research“
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Junior-Research-Executive-in-der-Meinungsforschung-im-Team--Political-Research-_JR1190-2](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Kln-Germany/Junior-Research-Executive-in-der-Meinungsforschung-im-Team--Political-Research-_JR1190-2)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1190
-- **Status:** scraped
-
 ### Survey Analytics Analyst II
 
 - **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mexico-City-Mexico/Survey-Analytics-Analyst-II_JR1199](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mexico-City-Mexico/Survey-Analytics-Analyst-II_JR1199)
@@ -94,14 +78,6 @@ _Generated: 2026-12-23T13:10:38.378Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1202
-- **Status:** scraped
-
-### Senior EU Accountant
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Senior-EU-Accountant_JR1005](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Senior-EU-Accountant_JR1005)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1005
 - **Status:** scraped
 
 ### Research Executive
