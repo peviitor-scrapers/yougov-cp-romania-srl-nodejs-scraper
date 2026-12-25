@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-24 |
+| Last Scraped | 2026-12-25 |
 
 ## Current Job Listings (43)
 
-_Generated: 2026-12-24T13:18:35.196Z_
+_Generated: 2026-12-25T13:07:44.292Z_
 
 ### Junior Survey Manager
 
