@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
-## Current Job Listings (43)
+## Current Job Listings (42)
 
-_Generated: 2026-12-27T12:43:53.998Z_
+_Generated: 2026-12-28T15:40:58.589Z_
 
 ### Junior Survey Manager
 
@@ -230,14 +230,6 @@ _Generated: 2026-12-27T12:43:53.998Z_
 - **Work Mode:** hybrid
 - **Location:** România
 - **Tags:** JR1051
-- **Status:** scraped
-
-### Talent Acquisition Partner
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Talent-Acquisition-Partner_JR1138-2](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mumbai-India/Talent-Acquisition-Partner_JR1138-2)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1138
 - **Status:** scraped
 
 ### GEO and SEO content manager
