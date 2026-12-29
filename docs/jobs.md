@@ -7,14 +7,14 @@
 | CIF | 48869513 |
 | Brand | YouGov |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GRIGORE ALEXANDRESCU, NR.89-97, METROPOLIS CENTER. CLADIREA A , ET.4 |
+| Location | București |
 | Website | [https://yougov.com](https://yougov.com) |
 | Careers | [https://jobs.yougov.com](https://jobs.yougov.com) |
-| Last Scraped | 2026-12-28 |
+| Last Scraped | 2026-12-29 |
 
-## Current Job Listings (42)
+## Current Job Listings (41)
 
-_Generated: 2026-12-28T15:40:58.589Z_
+_Generated: 2026-12-29T14:37:27.702Z_
 
 ### Junior Survey Manager
 
@@ -126,14 +126,6 @@ _Generated: 2026-12-28T15:40:58.589Z_
 - **Work Mode:** hybrid
 - **Location:** Bucharest
 - **Tags:** JR0657
-- **Status:** scraped
-
-### Sales Executive
-
-- **URL:** [https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Sales-Executive_JR1187](https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Sales-Executive_JR1187)
-- **Work Mode:** hybrid
-- **Location:** România
-- **Tags:** JR1187
 - **Status:** scraped
 
 ### Junior Consultant (m/w/d) Süßware National
